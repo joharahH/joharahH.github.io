@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Joharah</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+<header>
+    <h1>CONTACT JOHARAH</h1>
+    <nav role="navigation" aria-label="Main Navigation">
+        <a href="index.html">Home</a> | 
+        <a href="cv.html">CV</a> | 
+        <a href="projects.html">Projects</a> | 
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Send a Message</h2>
+        <form action="#" method="post" onsubmit="return validateForm()">
+            <p>
+                <label for="name-field">Name:</label><br>
+                <input type="text" id="name-field" name="name" required>
+            </p>
+
+            <p>
+                <label for="email-field">Email:</label><br>
+                <input type="email" id="email-field" name="email" required>
+            </p>
+
+            <p>
+                <label for="message-field">Message:</label><br>
+                <textarea id="message-field" name="message" rows="5" cols="40" required></textarea>
+            </p>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <section>
+        <h3>Direct Communication</h3>
+        <p>If you prefer to use your email client, click below:</p>
+        <a href="mailto:joharahhajlan1@gmail.com">Email Me</a>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Joharah</p>
+    <p><a href="#top">Back to Top</a></p>
+</footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
